@@ -1,0 +1,34 @@
+# Extracción de Datos
+docling>=2.0.0
+unstructured>=0.12.0
+PyMuPDF>=1.23.0  # (fitz)
+
+# OCR (PaddleOCR como motor principal, Tesseract como fallback)
+paddlepaddle==2.6.2
+paddleocr==2.9.1
+Pillow>=10.0.0
+
+# Base de Datos Vectorial
+pymilvus>=2.4.0
+
+# LLMs y Orquestación
+openai>=1.10.0
+langgraph>=0.0.26
+langchain-openai>=0.0.5
+voyageai>=0.2.0
+cohere>=5.0.0
+
+# Estructuración y Validación
+pydantic>=2.5.0
+pydantic-ai>=0.0.1  # si decides usarlo
+
+# Evaluación y Utilidades
+ragas>=0.1.0
+sentence-transformers>=2.2.0
+python-dotenv>=1.0.0
+
+# Servidor Web (API) y Streaming
+fastapi>=0.109.0
+uvicorn>=0.27.0
+python-multipart>=0.0.9
+sse-starlette>=2.0.0

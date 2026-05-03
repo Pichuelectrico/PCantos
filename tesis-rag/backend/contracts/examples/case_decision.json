@@ -1,0 +1,61 @@
+{
+  "module_detected": "pagare",
+  "facts": [
+    {
+      "id": "f1",
+      "type": "monto",
+      "value": "10000 USD",
+      "citations": [
+        {
+          "doc_id": "doc_001",
+          "doc_type": "pagare",
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "c1",
+          "quote": "Por la cantidad de diez mil dolares de los Estados Unidos"
+        }
+      ]
+    }
+  ],
+  "checklist": [
+    {
+      "requirement_id": "req_firma",
+      "critical": true,
+      "status": "cumple",
+      "rationale": "El documento presenta la firma del deudor.",
+      "citations": [
+        {
+          "doc_id": "doc_001",
+          "doc_type": "pagare",
+          "page_start": 2,
+          "page_end": 2,
+          "chunk_id": "c2",
+          "quote": "Firma del deudor: [Firma Ilegible]"
+        }
+      ],
+      "missing": []
+    }
+  ],
+  "decision": {
+    "outcome": "Procedente",
+    "rationale": "El pagare cumple con todos los requisitos legales exigibles, incluyendo la firma y el monto claro.",
+    "citations": [
+      {
+        "doc_id": "doc_001",
+        "doc_type": "pagare",
+        "page_start": 1,
+        "page_end": 2,
+        "chunk_id": "c1",
+        "quote": "Por la cantidad de diez mil dolares... Firma del deudor"
+      }
+    ]
+  },
+  "abstain": null,
+  "context_pack_id": "hash123",
+  "meta": {
+    "model_versions": {"llm": "gpt-4o"},
+    "retrieval_k": 5,
+    "rerank_used": true,
+    "created_at": "2026-02-24T12:00:00Z"
+  }
+}

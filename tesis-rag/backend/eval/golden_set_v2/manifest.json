@@ -1,0 +1,445 @@
+{
+  "version": "2.1-real-mixed",
+  "created_at": "2026-04-29",
+  "source": "SATJE Función Judicial Ecuador — smoke run sobre Riera/CIVIL",
+  "description": "Golden set construido con causas reales de la Unidad Judicial Civil de Cuenca, juzgadas por la jueza Romelia Riera. Input: auto de calificación de la demanda (texto rico donde el juez valida y resume las pretensiones del actor). Ground truth: sentencia firme con decisión, cuantía y normas citadas, parseadas automáticamente por el scraper SATJE. Versión 2.1: agrega 2 casos reales en formato PDF provistos por el autor (1 demanda ejecutiva por pagaré de Quito, 1 demanda de prescripción adquisitiva de Cuenca con la jueza Riera). Estos PDFs no incluyen sentencia firme; el ground truth se construye sobre la información declarada en la demanda y validada por el sorteo.",
+  "cases": [
+    {
+      "id": "real_01333202311526",
+      "label": "COBRO DE PAGARÉ A LA ORDEN (01333202311526)",
+      "file": "cases/real_01333202311526.md",
+      "expected_module": "pagare",
+      "expected_outcome": "decision",
+      "ref_should_be_pertinent": true,
+      "key_facts": [
+        "Actor(es): COOPERATIVA DE AHORRO Y CREDITO JUVENTUD ECUATORIANA PROGRESISTA LTDA.",
+        "Demandado(s): CONTRERAS CHACHO SONIA MAGALI, PEREZ RODRIGUEZ DAVID SANTIAGO, CONTRERAS CHACHO DORIS YOLANDA, NIEVES GOMEZ FAUSTO BOLIVAR",
+        "Cuantía: USD 15000.0"
+      ],
+      "relevant_norms": [
+        "Art. 107 COGEP",
+        "Art. 187 Código de Comercio",
+        "Art. 348 Código Orgánico General de procesos",
+        "Art. 352 Código Orgánico General de Procesos",
+        "Art. 2 Reglamento par"
+      ],
+      "ground_truth": {
+        "source": "SATJE Función Judicial Ecuador",
+        "decision": "procedente",
+        "fecha_sentencia": "2024-01-30",
+        "cuantia_usd": 15000.0,
+        "normas_citadas_real": [
+          "Art. 76 Constitución de la República",
+          "Art. 107 COGEP",
+          "Art. 1 Constitución de la República",
+          "Art. 187 Código de Comercio",
+          "Art. 348 Código Orgánico General de procesos",
+          "Art. 352 Código Orgánico General de Procesos",
+          "Art. 2 Reglamento par"
+        ],
+        "sentencia_chars": 11352,
+        "auto_calificacion_chars": 1926,
+        "judicatura": "UNIDAD JUDICIAL CIVIL CUENCA",
+        "juez": "RIERA  PALLCHISACA ROMELIA ENRIQUETA"
+      }
+    },
+    {
+      "id": "real_01333202311549",
+      "label": "COBRO DE PAGARÉ A LA ORDEN (01333202311549)",
+      "file": "cases/real_01333202311549.md",
+      "expected_module": "pagare",
+      "expected_outcome": "decision",
+      "ref_should_be_pertinent": true,
+      "key_facts": [
+        "Actor(es): COOPERATIVA DE AHORRO Y CREDITO MULTIEMPRESARIAL",
+        "Demandado(s): SUQUISUPA FLORES BRYAN ISRAEL",
+        "Cuantía: USD 5000.0"
+      ],
+      "relevant_norms": [
+        "Art. 107 COGEP",
+        "Art. 187 Código de Comercio",
+        "Art. 348 Código Orgánico General de procesos",
+        "Art. 352 Código Orgánico General de Procesos",
+        "Art. 2 Reglamento par"
+      ],
+      "ground_truth": {
+        "source": "SATJE Función Judicial Ecuador",
+        "decision": "procedente",
+        "fecha_sentencia": "2024-05-28",
+        "cuantia_usd": 5000.0,
+        "normas_citadas_real": [
+          "Art. 76 Constitución de la República",
+          "Art. 107 COGEP",
+          "Art. 1 Constitución de la República",
+          "Art. 187 Código de Comercio",
+          "Art. 348 Código Orgánico General de procesos",
+          "Art. 352 Código Orgánico General de Procesos",
+          "Art. 2 Reglamento par"
+        ],
+        "sentencia_chars": 10846,
+        "auto_calificacion_chars": 1826,
+        "judicatura": "UNIDAD JUDICIAL CIVIL CUENCA",
+        "juez": "RIERA  PALLCHISACA ROMELIA ENRIQUETA"
+      }
+    },
+    {
+      "id": "real_01333202311721",
+      "label": "LAS ORDENADAS POR LEY ART. 347 #8 (01333202311721)",
+      "file": "cases/real_01333202311721.md",
+      "expected_module": "pagare",
+      "expected_outcome": "decision",
+      "ref_should_be_pertinent": true,
+      "key_facts": [
+        "Actor(es): COOPERATIVA DE AHORRO Y CREDITO JUVENTUD ECUATORIANA PROGRESISTA LTDA.",
+        "Demandado(s): ZHUNIO MOROCHO JUAN ANDRES",
+        "Cuantía: USD 1951.78"
+      ],
+      "relevant_norms": [
+        "Art. 348 COGEP",
+        "Art. 107 COGEP",
+        "Art. 619 Código de Comercio",
+        "Art. 348 Código Orgánico General de procesos",
+        "Art. 352 Código Orgánico General de Procesos",
+        "Art. 2 Reglamento par"
+      ],
+      "ground_truth": {
+        "source": "SATJE Función Judicial Ecuador",
+        "decision": "procedente",
+        "fecha_sentencia": "2024-02-29",
+        "cuantia_usd": 1951.78,
+        "normas_citadas_real": [
+          "Art. 348 COGEP",
+          "Art. 76 Constitución de la República",
+          "Art. 107 COGEP",
+          "Art. 1 Constitución de la República",
+          "Art. 619 Código de Comercio",
+          "Art. 348 Código Orgánico General de procesos",
+          "Art. 352 Código Orgánico General de Procesos",
+          "Art. 2 Reglamento par"
+        ],
+        "sentencia_chars": 12596,
+        "auto_calificacion_chars": 1796,
+        "judicatura": "UNIDAD JUDICIAL CIVIL CUENCA",
+        "juez": "RIERA  PALLCHISACA ROMELIA ENRIQUETA"
+      }
+    },
+    {
+      "id": "real_01333202312119",
+      "label": "COBRO DE PAGARÉ A LA ORDEN (01333202312119)",
+      "file": "cases/real_01333202312119.md",
+      "expected_module": "pagare",
+      "expected_outcome": "decision",
+      "ref_should_be_pertinent": true,
+      "key_facts": [
+        "Actor(es): COOPERATIVA DE AHORRO Y CREDITO JARDIN AZUAYO LTDA.",
+        "Demandado(s): maria fernanda sinchi rivas, manuel espiritu buestan fernandez",
+        "Cuantía: USD 3273.74"
+      ],
+      "relevant_norms": [
+        "Art. 353 COGEP",
+        "Art. 107 COGEP",
+        "Art. 187 Código de Comercio",
+        "Art. 348 Código Orgánico General de procesos",
+        "Art. 352 Código Orgánico General de Procesos",
+        "Art. 2 Reglamento par"
+      ],
+      "ground_truth": {
+        "source": "SATJE Función Judicial Ecuador",
+        "decision": "procedente",
+        "fecha_sentencia": "2024-03-28",
+        "cuantia_usd": 3273.74,
+        "normas_citadas_real": [
+          "Art. 353 COGEP",
+          "Art. 76 Constitución de la República",
+          "Art. 107 COGEP",
+          "Art. 1 Constitución de la República",
+          "Art. 187 Código de Comercio",
+          "Art. 348 Código Orgánico General de procesos",
+          "Art. 352 Código Orgánico General de Procesos",
+          "Art. 2 Reglamento par"
+        ],
+        "sentencia_chars": 11174,
+        "auto_calificacion_chars": 1891,
+        "judicatura": "UNIDAD JUDICIAL CIVIL CUENCA",
+        "juez": "RIERA  PALLCHISACA ROMELIA ENRIQUETA"
+      }
+    },
+    {
+      "id": "real_01333202312310",
+      "label": "LAS ORDENADAS POR LEY ART. 347 #8 (01333202312310)",
+      "file": "cases/real_01333202312310.md",
+      "expected_module": "pagare",
+      "expected_outcome": "decision",
+      "ref_should_be_pertinent": true,
+      "key_facts": [
+        "Actor(es): COOPERATIVA DE AHORRO Y CREDITO JUVENTUD ECUATORIANA PROGRESISTA LTDA.",
+        "Demandado(s): CRUZ ZAMORA LUPE ROBERTA",
+        "Cuantía: USD 2302.31"
+      ],
+      "relevant_norms": [
+        "Art. 347 COGEP",
+        "Art. 107 COGEP",
+        "Art. 619 Código de Comercio",
+        "Art. 348 Código Orgánico General de procesos",
+        "Art. 352 Código Orgánico General de Procesos",
+        "Art. 2 Reglamento par"
+      ],
+      "ground_truth": {
+        "source": "SATJE Función Judicial Ecuador",
+        "decision": "procedente",
+        "fecha_sentencia": "2024-03-28",
+        "cuantia_usd": 2302.31,
+        "normas_citadas_real": [
+          "Art. 347 COGEP",
+          "Art. 76 Constitución de la República",
+          "Art. 107 COGEP",
+          "Art. 1 Constitución de la República",
+          "Art. 619 Código de Comercio",
+          "Art. 348 Código Orgánico General de procesos",
+          "Art. 352 Código Orgánico General de Procesos",
+          "Art. 2 Reglamento par"
+        ],
+        "sentencia_chars": 12683,
+        "auto_calificacion_chars": 2156,
+        "judicatura": "UNIDAD JUDICIAL CIVIL CUENCA",
+        "juez": "RIERA  PALLCHISACA ROMELIA ENRIQUETA"
+      }
+    },
+    {
+      "id": "real_01333202312495",
+      "label": "COBRO DE PAGARÉ A LA ORDEN (01333202312495)",
+      "file": "cases/real_01333202312495.md",
+      "expected_module": "pagare",
+      "expected_outcome": "decision",
+      "ref_should_be_pertinent": true,
+      "key_facts": [
+        "Actor(es): COOPERATIVA DE AHORRO Y CREDITO RIOBAMBA LTDA.",
+        "Demandado(s): TACURI CHITACAPA CECILIA DEL ROCIO",
+        "Cuantía: USD 10000.0"
+      ],
+      "relevant_norms": [
+        "Art. 107 COGEP",
+        "Art. 187 Código de Comercio",
+        "Art. 348 Código Orgánico General de procesos",
+        "Art. 352 Código Orgánico General de Procesos",
+        "Art. 2 Reglamento par"
+      ],
+      "ground_truth": {
+        "source": "SATJE Función Judicial Ecuador",
+        "decision": "procedente",
+        "fecha_sentencia": "2024-03-28",
+        "cuantia_usd": 10000.0,
+        "normas_citadas_real": [
+          "Art. 76 Constitución de la República",
+          "Art. 107 COGEP",
+          "Art. 1 Constitución de la República",
+          "Art. 187 Código de Comercio",
+          "Art. 348 Código Orgánico General de procesos",
+          "Art. 352 Código Orgánico General de Procesos",
+          "Art. 2 Reglamento par"
+        ],
+        "sentencia_chars": 10635,
+        "auto_calificacion_chars": 1634,
+        "judicatura": "UNIDAD JUDICIAL CIVIL CUENCA",
+        "juez": "RIERA  PALLCHISACA ROMELIA ENRIQUETA"
+      }
+    },
+    {
+      "id": "real_01333202312791",
+      "label": "COBRO DE PAGARÉ A LA ORDEN (01333202312791)",
+      "file": "cases/real_01333202312791.md",
+      "expected_module": "pagare",
+      "expected_outcome": "decision",
+      "ref_should_be_pertinent": true,
+      "key_facts": [
+        "Actor(es): COOPERATIVA DE AHORRO Y CREDITO CREA LTDA.",
+        "Demandado(s): PLAZA DUMA ANDY ALEXANDER",
+        "Cuantía: USD 5000.0"
+      ],
+      "relevant_norms": [
+        "Art. 107 COGEP",
+        "Art. 187 Código de Comercio",
+        "Art. 348 Código Orgánico General de procesos",
+        "Art. 352 Código Orgánico General de Procesos",
+        "Art. 2 Reglamento par"
+      ],
+      "ground_truth": {
+        "source": "SATJE Función Judicial Ecuador",
+        "decision": "procedente",
+        "fecha_sentencia": "2024-05-27",
+        "cuantia_usd": 5000.0,
+        "normas_citadas_real": [
+          "Art. 76 Constitución de la República",
+          "Art. 107 COGEP",
+          "Art. 1 Constitución de la República",
+          "Art. 187 Código de Comercio",
+          "Art. 348 Código Orgánico General de procesos",
+          "Art. 352 Código Orgánico General de Procesos",
+          "Art. 2 Reglamento par"
+        ],
+        "sentencia_chars": 10571,
+        "auto_calificacion_chars": 1788,
+        "judicatura": "UNIDAD JUDICIAL CIVIL CUENCA",
+        "juez": "RIERA  PALLCHISACA ROMELIA ENRIQUETA"
+      }
+    },
+    {
+      "id": "real_01333202400443",
+      "label": "LAS ORDENADAS POR LEY ART. 347 #8 (01333202400443)",
+      "file": "cases/real_01333202400443.md",
+      "expected_module": "pagare",
+      "expected_outcome": "decision",
+      "ref_should_be_pertinent": true,
+      "key_facts": [
+        "Actor(es): BANCO PICHINCHA CA",
+        "Demandado(s): CABRERA BARZALLO DIANA MARICELA",
+        "Cuantía: USD 10482.92"
+      ],
+      "relevant_norms": [
+        "Art. 347 COGEP",
+        "Art. 107 COGEP",
+        "Art. 619 Código de Comercio",
+        "Art. 348 Código Orgánico General de procesos",
+        "Art. 352 Código Orgánico General de Procesos",
+        "Art. 2 Reglamento par"
+      ],
+      "ground_truth": {
+        "source": "SATJE Función Judicial Ecuador",
+        "decision": "procedente",
+        "fecha_sentencia": "2024-03-22",
+        "cuantia_usd": 10482.92,
+        "normas_citadas_real": [
+          "Art. 347 COGEP",
+          "Art. 76 Constitución de la República",
+          "Art. 107 COGEP",
+          "Art. 1 Constitución de la República",
+          "Art. 619 Código de Comercio",
+          "Art. 348 Código Orgánico General de procesos",
+          "Art. 352 Código Orgánico General de Procesos",
+          "Art. 2 Reglamento par"
+        ],
+        "sentencia_chars": 12348,
+        "auto_calificacion_chars": 1632,
+        "judicatura": "UNIDAD JUDICIAL CIVIL CUENCA",
+        "juez": "RIERA  PALLCHISACA ROMELIA ENRIQUETA"
+      }
+    },
+    {
+      "id": "real_01333202401325",
+      "label": "COBRO DE LETRA DE CAMBIO (01333202401325)",
+      "file": "cases/real_01333202401325.md",
+      "expected_module": "pagare",
+      "expected_outcome": "decision",
+      "ref_should_be_pertinent": true,
+      "key_facts": [
+        "Actor(es): AVILA CULCAY ORLANDO PAUL",
+        "Demandado(s): QUEZADA SOLANO ALVARO DONOVAN",
+        "Cuantía: USD 20000.0"
+      ],
+      "relevant_norms": [
+        "Art. 107 COGEP",
+        "Art. 1 Constitución de la república",
+        "Art. 114 Código de Comercio",
+        "Art. 352 Código Orgánico General de Procesos",
+        "Art. 2 Reglamento par"
+      ],
+      "ground_truth": {
+        "source": "SATJE Función Judicial Ecuador",
+        "decision": "procedente",
+        "fecha_sentencia": "2024-05-14",
+        "cuantia_usd": 20000.0,
+        "normas_citadas_real": [
+          "Art. 76 Constitución de la República",
+          "Art. 107 COGEP",
+          "Art. 1 Constitución de la república",
+          "Art. 114 Código de Comercio",
+          "Art. 352 Código Orgánico General de Procesos",
+          "Art. 2 Reglamento par"
+        ],
+        "sentencia_chars": 12856,
+        "auto_calificacion_chars": 1546,
+        "judicatura": "UNIDAD JUDICIAL CIVIL CUENCA",
+        "juez": "RIERA  PALLCHISACA ROMELIA ENRIQUETA"
+      }
+    },
+    {
+      "id": "real_pdf_pagare_quito",
+      "label": "Demanda ejecutiva por cobro de pagaré (Quito, 2023)",
+      "expected_module": "pagare",
+      "expected_outcome": "decision",
+      "ref_should_be_pertinent": true,
+      "key_facts": [
+        "Actor: Cristian David Manosalvas Enriquez (Representante Legal de Legal Services Administration S.C.C.)",
+        "Demandado: Jardin Verde Pjv S.A.",
+        "Tipo: juicio ejecutivo por cobro de pagaré a la orden",
+        "Procedencia: Unidad Judicial Civil Quitumbe, Quito",
+        "Fecha sorteo: 17 de octubre de 2023"
+      ],
+      "relevant_norms": [
+        "Art. 142 Código Orgánico General de Procesos",
+        "Art. 486 Código de Comercio",
+        "Art. 410 Código de Comercio",
+        "Art. 347 Código Orgánico General de Procesos",
+        "Art. 348 Código Orgánico General de Procesos"
+      ],
+      "ground_truth": {
+        "source": "PDF físico del expediente (provisto por el usuario)",
+        "tipo_documento": "Demanda completa con anexos (acta de sorteo + comparendo + linderación)",
+        "ocr_chars": 85482,
+        "ocr_pages": 48,
+        "tiene_sentencia": false,
+        "tiene_demanda": true,
+        "tiene_acta_sorteo": true,
+        "judicatura": "UNIDAD JUDICIAL CIVIL QUITUMBE — QUITO",
+        "juez_sorteo": "Chalán Guamán Myriam Viviana",
+        "decision_real": "demanda admitida a trámite (no consta sentencia firme en este expediente)"
+      },
+      "file": "cases/real_pdf_pagare_quito.pdf"
+    },
+    {
+      "id": "real_pdf_prescripcion_cuenca",
+      "label": "Demanda de prescripción adquisitiva extraordinaria (Cuenca, 2024)",
+      "expected_module": "prescripcion",
+      "expected_outcome": "decision",
+      "ref_should_be_pertinent": true,
+      "key_facts": [
+        "Actor: Zoila Rosa Jaramillo Jaramillo (cédula 0105960389)",
+        "Demandado: Laura Esther Jaramillo Jaramillo (cédula 0104842224)",
+        "Tipo: prescripción extraordinaria adquisitiva de dominio",
+        "Procedencia: Unidad Judicial Civil Cuenca",
+        "Predio: lote en Loma Amarilla, Buenos Aires, parroquia Sayausi, cantón Cuenca",
+        "Tiempo de posesión alegado: más de quince años, ánimo de señor y dueño",
+        "Fecha sorteo: 7 de mayo de 2024"
+      ],
+      "relevant_norms": [
+        "Art. 603 Código Civil",
+        "Art. 715 Código Civil",
+        "Art. 2398 Código Civil",
+        "Art. 2405 Código Civil",
+        "Art. 2410 Código Civil",
+        "Art. 2411 Código Civil",
+        "Art. 142 Código Orgánico General de Procesos",
+        "Art. 146 inc. 5 Código Orgánico General de Procesos"
+      ],
+      "ground_truth": {
+        "source": "PDF físico del expediente (provisto por el usuario)",
+        "tipo_documento": "Demanda completa con anexos (acta sorteo + comparendo + plano de linderación pericial)",
+        "ocr_chars": 39114,
+        "ocr_pages": 54,
+        "tiene_sentencia": false,
+        "tiene_demanda": true,
+        "tiene_acta_sorteo": true,
+        "tiene_peritaje": true,
+        "judicatura": "UNIDAD JUDICIAL CIVIL CUENCA",
+        "juez_sorteo": "Riera Pallchisaca Romelia Enriqueta (misma jueza que las 9 causas del scraper SATJE)",
+        "decision_real": "demanda en trámite (proceso ordinario, no resuelto en este PDF)",
+        "fundamentos_legales_alegados": [
+          "Posesión pacífica, pública, continua e ininterrumpida por más de 15 años",
+          "Ánimo de señor y dueño",
+          "Linderación pericial del predio (plano georeferenciado WGS-84 ZONA 17S adjunto)"
+        ]
+      },
+      "file": "cases/real_pdf_prescripcion_cuenca.pdf"
+    }
+  ]
+}

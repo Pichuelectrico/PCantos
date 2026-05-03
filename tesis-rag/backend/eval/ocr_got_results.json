@@ -1,0 +1,41 @@
+[
+  {
+    "filename": "pagare_muestra.pdf",
+    "result": {
+      "engine": "GOT-OCR 2.0 (GPU)",
+      "convert_time_s": 0.3,
+      "total_chars": 74,
+      "total_chunks": 1,
+      "avg_chunk_len": 57.0,
+      "short_line_ratio": 0.0,
+      "alpha_ratio": 0.635,
+      "preview": "--- Pagina 1 ---\n[ERROR p1: 'GotOcr2Model' object has no attribute 'chat']"
+    }
+  },
+  {
+    "filename": "pdf.pdf",
+    "result": {
+      "engine": "GOT-OCR 2.0 (GPU)",
+      "convert_time_s": 35.3,
+      "total_chars": 3724,
+      "total_chunks": 48,
+      "avg_chunk_len": 58.0,
+      "short_line_ratio": 0.0,
+      "alpha_ratio": 0.606,
+      "preview": "--- Pagina 1 ---\n[ERROR p1: 'GotOcr2Model' object has no attribute 'chat']\n\n--- Pagina 2 ---\n[ERROR p2: 'GotOcr2Model' object has no attribute 'chat']\n\n--- Pagina 3 ---\n[ERROR p3: 'GotOcr2Model' object has no attribute 'chat']\n\n--- Pagina 4 ---\n[ERROR p4: 'GotOcr2Model' object has no attribute 'chat"
+    }
+  },
+  {
+    "filename": "pdf_prescripcion.pdf",
+    "result": {
+      "engine": "GOT-OCR 2.0 (GPU)",
+      "convert_time_s": 32.4,
+      "total_chars": 4192,
+      "total_chunks": 54,
+      "avg_chunk_len": 58.0,
+      "short_line_ratio": 0.0,
+      "alpha_ratio": 0.605,
+      "preview": "--- Pagina 1 ---\n[ERROR p1: 'GotOcr2Model' object has no attribute 'chat']\n\n--- Pagina 2 ---\n[ERROR p2: 'GotOcr2Model' object has no attribute 'chat']\n\n--- Pagina 3 ---\n[ERROR p3: 'GotOcr2Model' object has no attribute 'chat']\n\n--- Pagina 4 ---\n[ERROR p4: 'GotOcr2Model' object has no attribute 'chat"
+    }
+  }
+]

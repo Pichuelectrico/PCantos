@@ -1,0 +1,86 @@
+[
+  {
+    "case_id": "prescripcion_real",
+    "label": "Demanda de prescripcion adquisitiva (real)",
+    "metrics": {
+      "status": "OK",
+      "module_detected": "prescripcion",
+      "outcome": "abstain",
+      "citas_total": 16,
+      "citas_fully_verified": 16,
+      "case_chunks": 20,
+      "ref_count": 8,
+      "ref_pertinent": true,
+      "checklist_cumple": 7,
+      "checklist_falta": 5,
+      "checklist_total": 12,
+      "limitations_count": 6,
+      "observations": [
+        "Todas las citas verificadas"
+      ]
+    }
+  },
+  {
+    "case_id": "pagare_muestra",
+    "label": "Pagare a la orden (muestra)",
+    "metrics": {
+      "status": "OK",
+      "module_detected": "pagare",
+      "outcome": "abstain",
+      "citas_total": 21,
+      "citas_fully_verified": 21,
+      "case_chunks": 11,
+      "ref_count": 8,
+      "ref_pertinent": true,
+      "checklist_cumple": 9,
+      "checklist_falta": 0,
+      "checklist_total": 9,
+      "limitations_count": 5,
+      "observations": [
+        "Todas las citas verificadas"
+      ]
+    }
+  },
+  {
+    "case_id": "demanda_2",
+    "label": "Segunda demanda judicial (real)",
+    "metrics": {
+      "status": "OK",
+      "module_detected": "pagare",
+      "outcome": "abstain",
+      "citas_total": 20,
+      "citas_fully_verified": 20,
+      "case_chunks": 20,
+      "ref_count": 8,
+      "ref_pertinent": null,
+      "checklist_cumple": 8,
+      "checklist_falta": 1,
+      "checklist_total": 9,
+      "limitations_count": 5,
+      "observations": [
+        "Todas las citas verificadas"
+      ]
+    }
+  },
+  {
+    "case_id": "sintetico_insuficiente",
+    "label": "Documento sintetico con evidencia insuficiente",
+    "metrics": {
+      "status": "OK",
+      "module_detected": "unknown",
+      "outcome": "abstain",
+      "citas_total": 0,
+      "citas_fully_verified": 0,
+      "case_chunks": 1,
+      "ref_count": 8,
+      "ref_pertinent": true,
+      "checklist_cumple": 0,
+      "checklist_falta": 7,
+      "checklist_total": 7,
+      "limitations_count": 5,
+      "observations": [
+        "OK"
+      ]
+    }
+  }
+]

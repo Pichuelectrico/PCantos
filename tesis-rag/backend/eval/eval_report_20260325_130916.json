@@ -1,0 +1,77 @@
+[
+  {
+    "case_id": "prescripcion_real",
+    "label": "Demanda de prescripcion adquisitiva (real)",
+    "metrics": {
+      "status": "OK",
+      "module_detected": "prescripcion",
+      "outcome": "abstain",
+      "citas_total": 15,
+      "citas_fully_verified": 15,
+      "ref_count": 8,
+      "ref_pertinent": true,
+      "reasoning_summary_len": 1061,
+      "limitations_count": 6,
+      "observations": [
+        "Todas las citas completamente verificadas",
+        "Limitaciones reportadas: 6"
+      ]
+    }
+  },
+  {
+    "case_id": "pagare_muestra",
+    "label": "Pagare a la orden (muestra)",
+    "metrics": {
+      "status": "OK",
+      "module_detected": "pagare",
+      "outcome": "decision",
+      "citas_total": 24,
+      "citas_fully_verified": 24,
+      "ref_count": 8,
+      "ref_pertinent": true,
+      "reasoning_summary_len": 728,
+      "limitations_count": 4,
+      "observations": [
+        "Todas las citas completamente verificadas",
+        "Limitaciones reportadas: 4"
+      ]
+    }
+  },
+  {
+    "case_id": "demanda_2",
+    "label": "Segunda demanda judicial (real)",
+    "metrics": {
+      "status": "OK",
+      "module_detected": "pagare",
+      "outcome": "abstain",
+      "citas_total": 30,
+      "citas_fully_verified": 30,
+      "ref_count": 8,
+      "ref_pertinent": null,
+      "reasoning_summary_len": 1312,
+      "limitations_count": 5,
+      "observations": [
+        "Todas las citas completamente verificadas",
+        "Limitaciones reportadas: 5"
+      ]
+    }
+  },
+  {
+    "case_id": "sintetico_insuficiente",
+    "label": "Documento sintetico con evidencia insuficiente",
+    "metrics": {
+      "status": "OK",
+      "module_detected": "unknown",
+      "outcome": "abstain",
+      "citas_total": 0,
+      "citas_fully_verified": 0,
+      "ref_count": 8,
+      "ref_pertinent": true,
+      "reasoning_summary_len": 841,
+      "limitations_count": 4,
+      "observations": [
+        "Limitaciones reportadas: 4"
+      ]
+    }
+  }
+]

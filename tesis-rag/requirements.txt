@@ -1,0 +1,27 @@
+# Extracción de Datos
+docling>=2.0.0
+unstructured>=0.12.0
+PyMuPDF>=1.23.0  # (fitz)
+
+# Base de Datos Vectorial
+pymilvus>=2.4.0
+
+# LLMs y Orquestación
+openai>=1.10.0  # legacy: pipeline previo (caso vectorizado). Se mantiene por compatibilidad.
+anthropic>=0.40.0  # actual: pipeline long-context con Claude (caso directo en prompt)
+langgraph>=0.0.26
+langchain-openai>=0.0.5
+voyageai>=0.2.0
+cohere>=5.0.0
+
+# Estructuración y Validación
+pydantic>=2.5.0
+pydantic-ai>=0.0.1  # si decides usarlo
+
+# Evaluación y Utilidades
+ragas>=0.1.0
+sentence-transformers>=2.2.0
+python-dotenv>=1.0.0
+
+# Observabilidad
+langfuse>=3.0.0

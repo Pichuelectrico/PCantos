@@ -1,0 +1,73 @@
+[
+  {
+    "filename": "pagare_muestra.pdf",
+    "engines": [
+      {
+        "engine": "Tesseract (Docling)",
+        "convert_time_s": 138.8,
+        "total_chars": 948,
+        "total_chunks": 8,
+        "avg_chunk_len": 110.0,
+        "short_line_ratio": 0.0,
+        "alpha_ratio": 0.636,
+        "preview": "## PAGARE A LA ORDEN\n\nPor el monto de: $ 15,000.00 USD\n\nLugar y Fecha de Emisión: Quito, 28 de Febrero de 2026\n\nVencimiento: 31 de Diciembre de 2026\n\nYo,  JUAN  CARLOS  PEREZ  MENDOZA,  portador  de  la  cØdula  de  ciudadanía  No.  1700000000, domiciliado  en  la  ciudad  de  Quito,  por  medio  de"
+      },
+      {
+        "engine": "PaddleOCR PP-OCRv4 (GPU)",
+        "convert_time_s": 1.4,
+        "total_chars": 767,
+        "total_chunks": 1,
+        "avg_chunk_len": 750.0,
+        "short_line_ratio": 0.0,
+        "alpha_ratio": 0.713,
+        "preview": "--- Pagina 1 ---\nPAGARE A LA ORDEN\nPor el monto de: $ 15,000.00 USD\nLugar y Fecha de Emisi6n: Quito, 28 de Febrero de 2026\nVencimiento: 31 de Diciembre de 2026\nYo, JUAN CARLOS PEREZ MENDOZA, portador de la cédula de ciudadania No. 1700000000\ndomiciliado en la ciudad de Quito, por medio del presente "
+      }
+    ]
+  },
+  {
+    "filename": "pdf.pdf",
+    "engines": [
+      {
+        "engine": "Tesseract (Docling)",
+        "convert_time_s": 182.8,
+        "total_chars": 98917,
+        "total_chunks": 597,
+        "avg_chunk_len": 151.0,
+        "short_line_ratio": 0.244,
+        "alpha_ratio": 0.629,
+        "preview": "&lt;unknown&gt;\n\n<!-- image -->\n\n=\n\n## REPÚBLICA DEL ECUADOR\n\n## SORTEOS UNIDAD JUDICIAL DE LA QUITUMBE QUITO\n\n## ACTA DE SORTEO\n\nIngresado por:\n\nDAYANA.PROANO\n\n+\n\nRecibido en la ciudad de Quito el día de hoy, martes 17 de octubre de 2023, alas 16:02, el proceso de Civil, Tipo de procedimiento: Ejec"
+      },
+      {
+        "engine": "PaddleOCR PP-OCRv4 (GPU)",
+        "convert_time_s": 26.8,
+        "total_chars": 86265,
+        "total_chunks": 46,
+        "avg_chunk_len": 1854.0,
+        "short_line_ratio": 0.114,
+        "alpha_ratio": 0.702,
+        "preview": "--- Pagina 1 ---\n215397670-DFE\nFUNCIONJUDICIAL\nREPUBLICA DEL ECUADOR\nSORTEOS UNIDAD JUDICIAL DE LA QUITUMBE\nQUITO\nIngresado por: DAYANA.PROANO\nACTA DE SORTEO\nRecibido en la ciudad de Quito el dia de hoy, martes.17 de octubre de 2023,a.las 16:02, el\nproceso de Civil, Tipo de procedimiento: Ejecutivo "
+      }
+    ]
+  },
+  {
+    "filename": "pdf_prescripcion.pdf",
+    "engines": [
+      {
+        "engine": "Tesseract",
+        "error": "Merged element must be of same type as element.",
+        "total_chars": 0,
+        "total_chunks": 0
+      },
+      {
+        "engine": "PaddleOCR PP-OCRv4 (GPU)",
+        "convert_time_s": 13.4,
+        "total_chars": 40056,
+        "total_chunks": 27,
+        "avg_chunk_len": 1444.0,
+        "short_line_ratio": 0.098,
+        "alpha_ratio": 0.747,
+        "preview": "--- Pagina 1 ---\nOMO\n230746764-DFE\nFUNCION JUDICIAL\nMARIA LORENA\nANDRADE\nGUZMAN\nREPUBLICA DEL ECUADOR\nFirmado digitalmente po\nMARIA LORENA ANDRADE\nSALA DE SORTEOS\nGUZMAN\nFecha: 2024.05.07 13:57:01\n05'00'\nCUENCA\nIngresado por:DENIS.GUAMAN\nACTA DE SORTEO\nRecibido en la ciudad de Cuenca el dia de hoy, "
+      }
+    ]
+  }
+]

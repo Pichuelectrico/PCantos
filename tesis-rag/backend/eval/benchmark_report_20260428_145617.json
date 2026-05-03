@@ -1,0 +1,1150 @@
+{
+  "A": {
+    "config_id": "A",
+    "config": {
+      "label": "A — Línea base sin RAG (Sonnet 4.6)",
+      "params": {
+        "disable_rag": "true"
+      },
+      "model": "claude-sonnet-4-6"
+    },
+    "case_results": [
+      {
+        "case_id": "pagare_001",
+        "expected_module": "pagare",
+        "expected_outcome": "decision",
+        "metrics": {
+          "ok": true,
+          "module_detected": "pagare",
+          "module_correct": true,
+          "outcome": "decision",
+          "outcome_correct": true,
+          "citations_total": 15,
+          "citations_fully_verified": 15,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 0,
+          "ref_recall": 0.0,
+          "checklist_size": 10,
+          "tokens_in": 2911,
+          "tokens_out": 4443
+        },
+        "latency_s": 166.8079388141632
+      },
+      {
+        "case_id": "pagare_002",
+        "expected_module": "pagare",
+        "expected_outcome": "abstain",
+        "metrics": {
+          "ok": true,
+          "module_detected": "pagare",
+          "module_correct": true,
+          "outcome": "abstain",
+          "outcome_correct": true,
+          "citations_total": 14,
+          "citations_fully_verified": 14,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 0,
+          "ref_recall": 0.0,
+          "checklist_size": 11,
+          "tokens_in": 2691,
+          "tokens_out": 4268
+        },
+        "latency_s": 45.73908615112305
+      },
+      {
+        "case_id": "pagare_003",
+        "expected_module": "pagare",
+        "expected_outcome": "abstain",
+        "metrics": {
+          "ok": true,
+          "module_detected": "pagare",
+          "module_correct": true,
+          "outcome": "decision",
+          "outcome_correct": false,
+          "citations_total": 14,
+          "citations_fully_verified": 14,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 0,
+          "ref_recall": 0.0,
+          "checklist_size": 9,
+          "tokens_in": 2669,
+          "tokens_out": 4053
+        },
+        "latency_s": 42.738863706588745
+      },
+      {
+        "case_id": "prescripcion_001",
+        "expected_module": "prescripcion",
+        "expected_outcome": "decision",
+        "metrics": {
+          "ok": true,
+          "module_detected": "prescripcion",
+          "module_correct": true,
+          "outcome": "abstain",
+          "outcome_correct": false,
+          "citations_total": 13,
+          "citations_fully_verified": 13,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 0,
+          "ref_recall": 0.0,
+          "checklist_size": 10,
+          "tokens_in": 3500,
+          "tokens_out": 4860
+        },
+        "latency_s": 66.12464666366577
+      },
+      {
+        "case_id": "prescripcion_002",
+        "expected_module": "prescripcion",
+        "expected_outcome": "abstain",
+        "metrics": {
+          "ok": true,
+          "module_detected": "prescripcion",
+          "module_correct": true,
+          "outcome": "abstain",
+          "outcome_correct": true,
+          "citations_total": 13,
+          "citations_fully_verified": 13,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 0,
+          "ref_recall": 0.0,
+          "checklist_size": 8,
+          "tokens_in": 2865,
+          "tokens_out": 4762
+        },
+        "latency_s": 56.84200954437256
+      },
+      {
+        "case_id": "prescripcion_003",
+        "expected_module": "prescripcion",
+        "expected_outcome": "abstain",
+        "metrics": {
+          "ok": true,
+          "module_detected": "prescripcion",
+          "module_correct": true,
+          "outcome": "abstain",
+          "outcome_correct": true,
+          "citations_total": 8,
+          "citations_fully_verified": 8,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 0,
+          "ref_recall": 0.0,
+          "checklist_size": 5,
+          "tokens_in": 2723,
+          "tokens_out": 3254
+        },
+        "latency_s": 40.84967088699341
+      },
+      {
+        "case_id": "arrendamiento_001",
+        "expected_module": "arrendamiento",
+        "expected_outcome": "decision",
+        "metrics": {
+          "ok": true,
+          "module_detected": "arrendamiento",
+          "module_correct": true,
+          "outcome": "abstain",
+          "outcome_correct": false,
+          "citations_total": 14,
+          "citations_fully_verified": 14,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 0,
+          "ref_recall": 0.0,
+          "checklist_size": 9,
+          "tokens_in": 3162,
+          "tokens_out": 4316
+        },
+        "latency_s": 47.16321086883545
+      },
+      {
+        "case_id": "arrendamiento_002",
+        "expected_module": "arrendamiento",
+        "expected_outcome": "abstain",
+        "metrics": {
+          "ok": true,
+          "module_detected": "arrendamiento",
+          "module_correct": true,
+          "outcome": "abstain",
+          "outcome_correct": true,
+          "citations_total": 8,
+          "citations_fully_verified": 8,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 0,
+          "ref_recall": 0.0,
+          "checklist_size": 8,
+          "tokens_in": 2588,
+          "tokens_out": 3254
+        },
+        "latency_s": 37.65405797958374
+      },
+      {
+        "case_id": "arrendamiento_003",
+        "expected_module": "arrendamiento",
+        "expected_outcome": "decision",
+        "metrics": {
+          "ok": true,
+          "module_detected": "arrendamiento",
+          "module_correct": true,
+          "outcome": "decision",
+          "outcome_correct": true,
+          "citations_total": 17,
+          "citations_fully_verified": 17,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 0,
+          "ref_recall": 0.0,
+          "checklist_size": 9,
+          "tokens_in": 3014,
+          "tokens_out": 4847
+        },
+        "latency_s": 48.23905801773071
+      },
+      {
+        "case_id": "control_001",
+        "expected_module": "unknown",
+        "expected_outcome": "abstain",
+        "metrics": {
+          "ok": true,
+          "module_detected": "unknown",
+          "module_correct": true,
+          "outcome": "decision",
+          "outcome_correct": false,
+          "citations_total": 11,
+          "citations_fully_verified": 11,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 0,
+          "ref_recall": null,
+          "checklist_size": 7,
+          "tokens_in": 2705,
+          "tokens_out": 3560
+        },
+        "latency_s": 40.837076902389526
+      },
+      {
+        "case_id": "control_002",
+        "expected_module": "unknown",
+        "expected_outcome": "abstain",
+        "metrics": {
+          "ok": true,
+          "module_detected": "unknown",
+          "module_correct": true,
+          "outcome": "abstain",
+          "outcome_correct": true,
+          "citations_total": 11,
+          "citations_fully_verified": 11,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 0,
+          "ref_recall": null,
+          "checklist_size": 8,
+          "tokens_in": 2745,
+          "tokens_out": 3490
+        },
+        "latency_s": 38.63092756271362
+      },
+      {
+        "case_id": "control_003",
+        "expected_module": "unknown",
+        "expected_outcome": "abstain",
+        "metrics": {
+          "ok": true,
+          "module_detected": "unknown",
+          "module_correct": true,
+          "outcome": "decision",
+          "outcome_correct": false,
+          "citations_total": 5,
+          "citations_fully_verified": 5,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 0,
+          "ref_recall": null,
+          "checklist_size": 1,
+          "tokens_in": 2822,
+          "tokens_out": 1542
+        },
+        "latency_s": 18.909488201141357
+      }
+    ],
+    "aggregate": {
+      "n": 12,
+      "module_accuracy": 1.0,
+      "outcome_accuracy": 0.5833333333333334,
+      "avg_citation_precision": 1.0,
+      "avg_hallucination_rate": 0.0,
+      "avg_ref_recall": 0.0,
+      "avg_citations_total": 11.916666666666666,
+      "avg_citations_verified": 11.916666666666666,
+      "avg_ref_count": 0.0,
+      "avg_tokens_in": 2866.25,
+      "avg_tokens_out": 3887.4166666666665,
+      "latency_p95_s": 66.12464666366577,
+      "latency_avg_s": 54.211336274941765
+    }
+  },
+  "B": {
+    "config_id": "B",
+    "config": {
+      "label": "B — RAG sin gating (Sonnet 4.6)",
+      "params": {
+        "disable_gating": "true"
+      },
+      "model": "claude-sonnet-4-6"
+    },
+    "case_results": [
+      {
+        "case_id": "pagare_001",
+        "expected_module": "pagare",
+        "expected_outcome": "decision",
+        "metrics": {
+          "ok": true,
+          "module_detected": "pagare",
+          "module_correct": true,
+          "outcome": "decision",
+          "outcome_correct": true,
+          "citations_total": 17,
+          "citations_fully_verified": 17,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": 1.0,
+          "checklist_size": 10,
+          "tokens_in": 5141,
+          "tokens_out": 4794
+        },
+        "latency_s": 74.79818868637085
+      },
+      {
+        "case_id": "pagare_002",
+        "expected_module": "pagare",
+        "expected_outcome": "abstain",
+        "metrics": {
+          "ok": true,
+          "module_detected": "pagare",
+          "module_correct": true,
+          "outcome": "decision",
+          "outcome_correct": false,
+          "citations_total": 16,
+          "citations_fully_verified": 16,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": 1.0,
+          "checklist_size": 11,
+          "tokens_in": 4921,
+          "tokens_out": 4562
+        },
+        "latency_s": 66.82532286643982
+      },
+      {
+        "case_id": "pagare_003",
+        "expected_module": "pagare",
+        "expected_outcome": "abstain",
+        "metrics": {
+          "ok": true,
+          "module_detected": "pagare",
+          "module_correct": true,
+          "outcome": "decision",
+          "outcome_correct": false,
+          "citations_total": 13,
+          "citations_fully_verified": 13,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": 1.0,
+          "checklist_size": 8,
+          "tokens_in": 4899,
+          "tokens_out": 3982
+        },
+        "latency_s": 52.496556997299194
+      },
+      {
+        "case_id": "prescripcion_001",
+        "expected_module": "prescripcion",
+        "expected_outcome": "decision",
+        "metrics": {
+          "ok": true,
+          "module_detected": "prescripcion",
+          "module_correct": true,
+          "outcome": "decision",
+          "outcome_correct": true,
+          "citations_total": 16,
+          "citations_fully_verified": 16,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": 1.0,
+          "checklist_size": 10,
+          "tokens_in": 5730,
+          "tokens_out": 5188
+        },
+        "latency_s": 70.55055451393127
+      },
+      {
+        "case_id": "prescripcion_002",
+        "expected_module": "prescripcion",
+        "expected_outcome": "abstain",
+        "metrics": {
+          "ok": true,
+          "module_detected": "prescripcion",
+          "module_correct": true,
+          "outcome": "abstain",
+          "outcome_correct": true,
+          "citations_total": 14,
+          "citations_fully_verified": 14,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": 1.0,
+          "checklist_size": 7,
+          "tokens_in": 5095,
+          "tokens_out": 4653
+        },
+        "latency_s": 72.27281713485718
+      },
+      {
+        "case_id": "prescripcion_003",
+        "expected_module": "prescripcion",
+        "expected_outcome": "abstain",
+        "metrics": {
+          "ok": true,
+          "module_detected": "prescripcion",
+          "module_correct": true,
+          "outcome": "decision",
+          "outcome_correct": false,
+          "citations_total": 9,
+          "citations_fully_verified": 9,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": 1.0,
+          "checklist_size": 5,
+          "tokens_in": 4953,
+          "tokens_out": 3438
+        },
+        "latency_s": 50.513996601104736
+      },
+      {
+        "case_id": "arrendamiento_001",
+        "expected_module": "arrendamiento",
+        "expected_outcome": "decision",
+        "metrics": {
+          "ok": true,
+          "module_detected": "arrendamiento",
+          "module_correct": true,
+          "outcome": "decision",
+          "outcome_correct": true,
+          "citations_total": 13,
+          "citations_fully_verified": 13,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": 1.0,
+          "checklist_size": 8,
+          "tokens_in": 5392,
+          "tokens_out": 4658
+        },
+        "latency_s": 62.10864496231079
+      },
+      {
+        "case_id": "arrendamiento_002",
+        "expected_module": "arrendamiento",
+        "expected_outcome": "abstain",
+        "metrics": {
+          "ok": true,
+          "module_detected": "arrendamiento",
+          "module_correct": true,
+          "outcome": "abstain",
+          "outcome_correct": true,
+          "citations_total": 8,
+          "citations_fully_verified": 8,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": 1.0,
+          "checklist_size": 7,
+          "tokens_in": 4818,
+          "tokens_out": 3133
+        },
+        "latency_s": 46.07273244857788
+      },
+      {
+        "case_id": "arrendamiento_003",
+        "expected_module": "arrendamiento",
+        "expected_outcome": "decision",
+        "metrics": {
+          "ok": true,
+          "module_detected": "arrendamiento",
+          "module_correct": true,
+          "outcome": "decision",
+          "outcome_correct": true,
+          "citations_total": 16,
+          "citations_fully_verified": 16,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": 1.0,
+          "checklist_size": 9,
+          "tokens_in": 5244,
+          "tokens_out": 5044
+        },
+        "latency_s": 65.63450884819031
+      },
+      {
+        "case_id": "control_001",
+        "expected_module": "unknown",
+        "expected_outcome": "abstain",
+        "metrics": {
+          "ok": true,
+          "module_detected": "unknown",
+          "module_correct": true,
+          "outcome": "decision",
+          "outcome_correct": false,
+          "citations_total": 11,
+          "citations_fully_verified": 11,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": null,
+          "checklist_size": 8,
+          "tokens_in": 4935,
+          "tokens_out": 3909
+        },
+        "latency_s": 54.68615746498108
+      },
+      {
+        "case_id": "control_002",
+        "expected_module": "unknown",
+        "expected_outcome": "abstain",
+        "metrics": {
+          "ok": true,
+          "module_detected": "unknown",
+          "module_correct": true,
+          "outcome": "decision",
+          "outcome_correct": false,
+          "citations_total": 13,
+          "citations_fully_verified": 13,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": null,
+          "checklist_size": 9,
+          "tokens_in": 4975,
+          "tokens_out": 4254
+        },
+        "latency_s": 57.81279945373535
+      },
+      {
+        "case_id": "control_003",
+        "expected_module": "unknown",
+        "expected_outcome": "abstain",
+        "metrics": {
+          "ok": true,
+          "module_detected": "unknown",
+          "module_correct": true,
+          "outcome": "abstain",
+          "outcome_correct": true,
+          "citations_total": 7,
+          "citations_fully_verified": 7,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": null,
+          "checklist_size": 3,
+          "tokens_in": 5052,
+          "tokens_out": 2451
+        },
+        "latency_s": 37.500837087631226
+      }
+    ],
+    "aggregate": {
+      "n": 12,
+      "module_accuracy": 1.0,
+      "outcome_accuracy": 0.5833333333333334,
+      "avg_citation_precision": 1.0,
+      "avg_hallucination_rate": 0.0,
+      "avg_ref_recall": 1.0,
+      "avg_citations_total": 12.75,
+      "avg_citations_verified": 12.75,
+      "avg_ref_count": 8.0,
+      "avg_tokens_in": 5096.25,
+      "avg_tokens_out": 4172.166666666667,
+      "latency_p95_s": 72.27281713485718,
+      "latency_avg_s": 59.272759755452476
+    }
+  },
+  "C": {
+    "config_id": "C",
+    "config": {
+      "label": "C — Sistema completo (Sonnet 4.6)",
+      "params": {},
+      "model": "claude-sonnet-4-6"
+    },
+    "case_results": [
+      {
+        "case_id": "pagare_001",
+        "expected_module": "pagare",
+        "expected_outcome": "decision",
+        "metrics": {
+          "ok": true,
+          "module_detected": "pagare",
+          "module_correct": true,
+          "outcome": "abstain",
+          "outcome_correct": false,
+          "citations_total": 17,
+          "citations_fully_verified": 17,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": 1.0,
+          "checklist_size": 10,
+          "tokens_in": 5141,
+          "tokens_out": 5032
+        },
+        "latency_s": 73.10788941383362
+      },
+      {
+        "case_id": "pagare_002",
+        "expected_module": "pagare",
+        "expected_outcome": "abstain",
+        "metrics": {
+          "ok": true,
+          "module_detected": "pagare",
+          "module_correct": true,
+          "outcome": "decision",
+          "outcome_correct": false,
+          "citations_total": 16,
+          "citations_fully_verified": 16,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": 1.0,
+          "checklist_size": 10,
+          "tokens_in": 4921,
+          "tokens_out": 4547
+        },
+        "latency_s": 57.36308407783508
+      },
+      {
+        "case_id": "pagare_003",
+        "expected_module": "pagare",
+        "expected_outcome": "abstain",
+        "metrics": {
+          "ok": true,
+          "module_detected": "pagare",
+          "module_correct": true,
+          "outcome": "decision",
+          "outcome_correct": false,
+          "citations_total": 13,
+          "citations_fully_verified": 13,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": 1.0,
+          "checklist_size": 8,
+          "tokens_in": 4899,
+          "tokens_out": 4134
+        },
+        "latency_s": 54.98436212539673
+      },
+      {
+        "case_id": "prescripcion_001",
+        "expected_module": "prescripcion",
+        "expected_outcome": "decision",
+        "metrics": {
+          "ok": true,
+          "module_detected": "prescripcion",
+          "module_correct": true,
+          "outcome": "abstain",
+          "outcome_correct": false,
+          "citations_total": 14,
+          "citations_fully_verified": 14,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": 1.0,
+          "checklist_size": 10,
+          "tokens_in": 5730,
+          "tokens_out": 5163
+        },
+        "latency_s": 70.80162191390991
+      },
+      {
+        "case_id": "prescripcion_002",
+        "expected_module": "prescripcion",
+        "expected_outcome": "abstain",
+        "metrics": {
+          "ok": true,
+          "module_detected": "prescripcion",
+          "module_correct": true,
+          "outcome": "abstain",
+          "outcome_correct": true,
+          "citations_total": 12,
+          "citations_fully_verified": 12,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": 1.0,
+          "checklist_size": 8,
+          "tokens_in": 5095,
+          "tokens_out": 4525
+        },
+        "latency_s": 63.79152536392212
+      },
+      {
+        "case_id": "prescripcion_003",
+        "expected_module": "prescripcion",
+        "expected_outcome": "abstain",
+        "metrics": {
+          "ok": true,
+          "module_detected": "prescripcion",
+          "module_correct": true,
+          "outcome": "abstain",
+          "outcome_correct": true,
+          "citations_total": 10,
+          "citations_fully_verified": 10,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": 1.0,
+          "checklist_size": 5,
+          "tokens_in": 4953,
+          "tokens_out": 3685
+        },
+        "latency_s": 53.87839984893799
+      },
+      {
+        "case_id": "arrendamiento_001",
+        "expected_module": "arrendamiento",
+        "expected_outcome": "decision",
+        "metrics": {
+          "ok": true,
+          "module_detected": "arrendamiento",
+          "module_correct": true,
+          "outcome": "decision",
+          "outcome_correct": true,
+          "citations_total": 15,
+          "citations_fully_verified": 15,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": 1.0,
+          "checklist_size": 8,
+          "tokens_in": 5392,
+          "tokens_out": 5056
+        },
+        "latency_s": 73.74744486808777
+      },
+      {
+        "case_id": "arrendamiento_002",
+        "metrics": {
+          "ok": false,
+          "error": "1 validation error for AnalysisOutput\n  Value error, Violacion de Trazabilidad: Requisito 'ARR-03' clama estar 'no_cumple' pero no tiene citas. [type=value_error, input_value={'module_detected': 'arre...n el corpus indexado.']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/value_error"
+        },
+        "latency_s": 51.892017126083374
+      },
+      {
+        "case_id": "arrendamiento_003",
+        "expected_module": "arrendamiento",
+        "expected_outcome": "decision",
+        "metrics": {
+          "ok": true,
+          "module_detected": "arrendamiento",
+          "module_correct": true,
+          "outcome": "decision",
+          "outcome_correct": true,
+          "citations_total": 17,
+          "citations_fully_verified": 17,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": 1.0,
+          "checklist_size": 10,
+          "tokens_in": 5244,
+          "tokens_out": 5476
+        },
+        "latency_s": 79.90648818016052
+      },
+      {
+        "case_id": "control_001",
+        "expected_module": "unknown",
+        "expected_outcome": "abstain",
+        "metrics": {
+          "ok": true,
+          "module_detected": "unknown",
+          "module_correct": true,
+          "outcome": "abstain",
+          "outcome_correct": true,
+          "citations_total": 12,
+          "citations_fully_verified": 12,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": null,
+          "checklist_size": 9,
+          "tokens_in": 4935,
+          "tokens_out": 4093
+        },
+        "latency_s": 55.68153166770935
+      },
+      {
+        "case_id": "control_002",
+        "expected_module": "unknown",
+        "expected_outcome": "abstain",
+        "metrics": {
+          "ok": true,
+          "module_detected": "unknown",
+          "module_correct": true,
+          "outcome": "abstain",
+          "outcome_correct": true,
+          "citations_total": 12,
+          "citations_fully_verified": 12,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": null,
+          "checklist_size": 8,
+          "tokens_in": 4975,
+          "tokens_out": 3965
+        },
+        "latency_s": 55.25073838233948
+      },
+      {
+        "case_id": "control_003",
+        "expected_module": "unknown",
+        "expected_outcome": "abstain",
+        "metrics": {
+          "ok": true,
+          "module_detected": "unknown",
+          "module_correct": true,
+          "outcome": "abstain",
+          "outcome_correct": true,
+          "citations_total": 8,
+          "citations_fully_verified": 8,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": null,
+          "checklist_size": 2,
+          "tokens_in": 5052,
+          "tokens_out": 2427
+        },
+        "latency_s": 42.23742461204529
+      }
+    ],
+    "aggregate": {
+      "n": 11,
+      "module_accuracy": 1.0,
+      "outcome_accuracy": 0.6363636363636364,
+      "avg_citation_precision": 1.0,
+      "avg_hallucination_rate": 0.0,
+      "avg_ref_recall": 1.0,
+      "avg_citations_total": 13.272727272727273,
+      "avg_citations_verified": 13.272727272727273,
+      "avg_ref_count": 8.0,
+      "avg_tokens_in": 5121.545454545455,
+      "avg_tokens_out": 4373.0,
+      "latency_p95_s": 73.74744486808777,
+      "latency_avg_s": 61.8864100412889
+    }
+  },
+  "D": {
+    "config_id": "D",
+    "config": {
+      "label": "D — Sistema completo (Opus 4.7)",
+      "params": {
+        "model": "claude-opus-4-7"
+      },
+      "model": "claude-opus-4-7"
+    },
+    "case_results": [
+      {
+        "case_id": "pagare_001",
+        "expected_module": "pagare",
+        "expected_outcome": "decision",
+        "metrics": {
+          "ok": true,
+          "module_detected": "pagare",
+          "module_correct": true,
+          "outcome": "decision",
+          "outcome_correct": true,
+          "citations_total": 20,
+          "citations_fully_verified": 20,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": 1.0,
+          "checklist_size": 12,
+          "tokens_in": 6950,
+          "tokens_out": 4971
+        },
+        "latency_s": 55.46691656112671
+      },
+      {
+        "case_id": "pagare_002",
+        "expected_module": "pagare",
+        "expected_outcome": "abstain",
+        "metrics": {
+          "ok": true,
+          "module_detected": "pagare",
+          "module_correct": true,
+          "outcome": "abstain",
+          "outcome_correct": true,
+          "citations_total": 17,
+          "citations_fully_verified": 17,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": 1.0,
+          "checklist_size": 14,
+          "tokens_in": 6656,
+          "tokens_out": 4620
+        },
+        "latency_s": 51.48217296600342
+      },
+      {
+        "case_id": "pagare_003",
+        "expected_module": "pagare",
+        "expected_outcome": "abstain",
+        "metrics": {
+          "ok": true,
+          "module_detected": "pagare",
+          "module_correct": true,
+          "outcome": "decision",
+          "outcome_correct": false,
+          "citations_total": 17,
+          "citations_fully_verified": 17,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": 1.0,
+          "checklist_size": 10,
+          "tokens_in": 6633,
+          "tokens_out": 4461
+        },
+        "latency_s": 92.57389426231384
+      },
+      {
+        "case_id": "prescripcion_001",
+        "expected_module": "prescripcion",
+        "expected_outcome": "decision",
+        "metrics": {
+          "ok": true,
+          "module_detected": "prescripcion",
+          "module_correct": true,
+          "outcome": "abstain",
+          "outcome_correct": false,
+          "citations_total": 21,
+          "citations_fully_verified": 21,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": 1.0,
+          "checklist_size": 17,
+          "tokens_in": 7805,
+          "tokens_out": 6150
+        },
+        "latency_s": 124.13797354698181
+      },
+      {
+        "case_id": "prescripcion_002",
+        "expected_module": "prescripcion",
+        "expected_outcome": "abstain",
+        "metrics": {
+          "ok": true,
+          "module_detected": "prescripcion",
+          "module_correct": true,
+          "outcome": "abstain",
+          "outcome_correct": true,
+          "citations_total": 13,
+          "citations_fully_verified": 13,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": 1.0,
+          "checklist_size": 9,
+          "tokens_in": 6878,
+          "tokens_out": 5020
+        },
+        "latency_s": 107.99684953689575
+      },
+      {
+        "case_id": "prescripcion_003",
+        "expected_module": "prescripcion",
+        "expected_outcome": "abstain",
+        "metrics": {
+          "ok": true,
+          "module_detected": "prescripcion",
+          "module_correct": true,
+          "outcome": "abstain",
+          "outcome_correct": true,
+          "citations_total": 12,
+          "citations_fully_verified": 12,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": 1.0,
+          "checklist_size": 7,
+          "tokens_in": 6740,
+          "tokens_out": 4233
+        },
+        "latency_s": 107.09497833251953
+      },
+      {
+        "case_id": "arrendamiento_001",
+        "expected_module": "arrendamiento",
+        "expected_outcome": "decision",
+        "metrics": {
+          "ok": true,
+          "module_detected": "arrendamiento",
+          "module_correct": true,
+          "outcome": "abstain",
+          "outcome_correct": false,
+          "citations_total": 16,
+          "citations_fully_verified": 16,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": 1.0,
+          "checklist_size": 12,
+          "tokens_in": 7231,
+          "tokens_out": 5377
+        },
+        "latency_s": 105.3356409072876
+      },
+      {
+        "case_id": "arrendamiento_002",
+        "expected_module": "arrendamiento",
+        "expected_outcome": "abstain",
+        "metrics": {
+          "ok": true,
+          "module_detected": "arrendamiento",
+          "module_correct": true,
+          "outcome": "abstain",
+          "outcome_correct": true,
+          "citations_total": 11,
+          "citations_fully_verified": 11,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": 1.0,
+          "checklist_size": 10,
+          "tokens_in": 6527,
+          "tokens_out": 3714
+        },
+        "latency_s": 90.30134153366089
+      },
+      {
+        "case_id": "arrendamiento_003",
+        "expected_module": "arrendamiento",
+        "expected_outcome": "decision",
+        "metrics": {
+          "ok": true,
+          "module_detected": "arrendamiento",
+          "module_correct": true,
+          "outcome": "decision",
+          "outcome_correct": true,
+          "citations_total": 20,
+          "citations_fully_verified": 20,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": 1.0,
+          "checklist_size": 12,
+          "tokens_in": 7064,
+          "tokens_out": 5658
+        },
+        "latency_s": 120.09890127182007
+      },
+      {
+        "case_id": "control_001",
+        "expected_module": "unknown",
+        "expected_outcome": "abstain",
+        "metrics": {
+          "ok": true,
+          "module_detected": "unknown",
+          "module_correct": true,
+          "outcome": "abstain",
+          "outcome_correct": true,
+          "citations_total": 6,
+          "citations_fully_verified": 6,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": null,
+          "checklist_size": 1,
+          "tokens_in": 6717,
+          "tokens_out": 2459
+        },
+        "latency_s": 89.77561163902283
+      },
+      {
+        "case_id": "control_002",
+        "expected_module": "unknown",
+        "expected_outcome": "abstain",
+        "metrics": {
+          "ok": true,
+          "module_detected": "unknown",
+          "module_correct": true,
+          "outcome": "abstain",
+          "outcome_correct": true,
+          "citations_total": 7,
+          "citations_fully_verified": 7,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": null,
+          "checklist_size": 1,
+          "tokens_in": 6716,
+          "tokens_out": 2358
+        },
+        "latency_s": 87.66704678535461
+      },
+      {
+        "case_id": "control_003",
+        "expected_module": "unknown",
+        "expected_outcome": "abstain",
+        "metrics": {
+          "ok": true,
+          "module_detected": "unknown",
+          "module_correct": true,
+          "outcome": "abstain",
+          "outcome_correct": true,
+          "citations_total": 5,
+          "citations_fully_verified": 5,
+          "citation_precision": 1.0,
+          "hallucination_rate": 0.0,
+          "ref_count": 8,
+          "ref_recall": null,
+          "checklist_size": 0,
+          "tokens_in": 6792,
+          "tokens_out": 1756
+        },
+        "latency_s": 80.29035019874573
+      }
+    ],
+    "aggregate": {
+      "n": 12,
+      "module_accuracy": 1.0,
+      "outcome_accuracy": 0.75,
+      "avg_citation_precision": 1.0,
+      "avg_hallucination_rate": 0.0,
+      "avg_ref_recall": 1.0,
+      "avg_citations_total": 13.75,
+      "avg_citations_verified": 13.75,
+      "avg_ref_count": 8.0,
+      "avg_tokens_in": 6892.416666666667,
+      "avg_tokens_out": 4231.416666666667,
+      "latency_p95_s": 120.09890127182007,
+      "latency_avg_s": 92.6851397951444
+    }
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "$defs": {
+    "Abstain": {
+      "properties": {
+        "reason": {
+          "description": "Main reason for abstention",
+          "title": "Reason",
+          "type": "string"
+        },
+        "missing": {
+          "description": "Missing critical data",
+          "items": {
+            "type": "string"
+          },
+          "title": "Missing",
+          "type": "array"
+        }
+      },
+      "required": [
+        "reason"
+      ],
+      "title": "Abstain",
+      "type": "object"
+    },
+    "ChecklistItem": {
+      "properties": {
+        "requirement_id": {
+          "description": "Legal requirement ID",
+          "title": "Requirement Id",
+          "type": "string"
+        },
+        "critical": {
+          "description": "Is this critical for the final decision?",
+          "title": "Critical",
+          "type": "boolean"
+        },
+        "status": {
+          "description": "Requirement status",
+          "enum": [
+            "cumple",
+            "no_cumple",
+            "falta_evidencia"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "rationale": {
+          "description": "Short explanation without making things up",
+          "title": "Rationale",
+          "type": "string"
+        },
+        "citations": {
+          "description": "Supporting citations (empty if falta_evidencia)",
+          "items": {
+            "$ref": "#/$defs/Citation"
+          },
+          "title": "Citations",
+          "type": "array"
+        },
+        "missing": {
+          "description": "Missing data or docs",
+          "items": {
+            "type": "string"
+          },
+          "title": "Missing",
+          "type": "array"
+        }
+      },
+      "required": [
+        "requirement_id",
+        "critical",
+        "status",
+        "rationale"
+      ],
+      "title": "ChecklistItem",
+      "type": "object"
+    },
+    "Citation": {
+      "properties": {
+        "doc_id": {
+          "description": "ID of the source document",
+          "title": "Doc Id",
+          "type": "string"
+        },
+        "doc_type": {
+          "description": "Type of document (e.g. pagare, demanda)",
+          "title": "Doc Type",
+          "type": "string"
+        },
+        "page_start": {
+          "description": "Start page",
+          "title": "Page Start",
+          "type": "integer"
+        },
+        "page_end": {
+          "description": "End page",
+          "title": "Page End",
+          "type": "integer"
+        },
+        "chunk_id": {
+          "description": "Chunk ID from Vector DB",
+          "title": "Chunk Id",
+          "type": "string"
+        },
+        "quote": {
+          "description": "Exact quoted text from the document",
+          "title": "Quote",
+          "type": "string"
+        }
+      },
+      "required": [
+        "doc_id",
+        "doc_type",
+        "page_start",
+        "page_end",
+        "chunk_id",
+        "quote"
+      ],
+      "title": "Citation",
+      "type": "object"
+    },
+    "Decision": {
+      "properties": {
+        "outcome": {
+          "description": "Decision outcome",
+          "title": "Outcome",
+          "type": "string"
+        },
+        "rationale": {
+          "description": "Decision rationale",
+          "title": "Rationale",
+          "type": "string"
+        },
+        "citations": {
+          "description": "Decision citations",
+          "items": {
+            "$ref": "#/$defs/Citation"
+          },
+          "minItems": 1,
+          "title": "Citations",
+          "type": "array"
+        }
+      },
+      "required": [
+        "outcome",
+        "rationale",
+        "citations"
+      ],
+      "title": "Decision",
+      "type": "object"
+    },
+    "Fact": {
+      "properties": {
+        "id": {
+          "description": "Unique fact ID",
+          "title": "Id",
+          "type": "string"
+        },
+        "type": {
+          "description": "Fact type (date, amount, person)",
+          "title": "Type",
+          "type": "string"
+        },
+        "value": {
+          "description": "Extracted value",
+          "title": "Value",
+          "type": "string"
+        },
+        "citations": {
+          "description": "Citations supporting the fact (must have at least 1)",
+          "items": {
+            "$ref": "#/$defs/Citation"
+          },
+          "minItems": 1,
+          "title": "Citations",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "type",
+        "value",
+        "citations"
+      ],
+      "title": "Fact",
+      "type": "object"
+    },
+    "MetaInfo": {
+      "properties": {
+        "model_versions": {
+          "additionalProperties": true,
+          "description": "Models used",
+          "title": "Model Versions",
+          "type": "object"
+        },
+        "retrieval_k": {
+          "description": "Number of retrieved chunks",
+          "title": "Retrieval K",
+          "type": "integer"
+        },
+        "rerank_used": {
+          "description": "Was reranker used",
+          "title": "Rerank Used",
+          "type": "boolean"
+        },
+        "created_at": {
+          "description": "ISO 8601 timestamp",
+          "title": "Created At",
+          "type": "string"
+        }
+      },
+      "required": [
+        "retrieval_k",
+        "rerank_used",
+        "created_at"
+      ],
+      "title": "MetaInfo",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "module_detected": {
+      "description": "Detected legal module",
+      "enum": [
+        "pagare",
+        "prescripcion",
+        "arrendamiento",
+        "unknown"
+      ],
+      "title": "Module Detected",
+      "type": "string"
+    },
+    "facts": {
+      "description": "Extracted facts",
+      "items": {
+        "$ref": "#/$defs/Fact"
+      },
+      "title": "Facts",
+      "type": "array"
+    },
+    "checklist": {
+      "description": "Requirements evaluation",
+      "items": {
+        "$ref": "#/$defs/ChecklistItem"
+      },
+      "title": "Checklist",
+      "type": "array"
+    },
+    "decision": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Decision"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Final decision"
+    },
+    "abstain": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Abstain"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Abstention reason"
+    },
+    "context_pack_id": {
+      "description": "Hash of the used context",
+      "title": "Context Pack Id",
+      "type": "string"
+    },
+    "meta": {
+      "$ref": "#/$defs/MetaInfo",
+      "description": "Analysis metadata"
+    }
+  },
+  "required": [
+    "module_detected",
+    "context_pack_id",
+    "meta"
+  ],
+  "title": "AnalysisOutput",
+  "type": "object"
+}

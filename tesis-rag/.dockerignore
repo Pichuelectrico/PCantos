@@ -1,0 +1,11 @@
+# Ignorar volúmenes de base de datos
+volumes/
+infra/volumes/
+.venv/
+node_modules/
+.next/
+__pycache__/
+*.swp
+*.log
+outputs/
+.git/

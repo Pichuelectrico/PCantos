@@ -1,0 +1,26 @@
+{
+  "module_detected": "pagare",
+  "facts": [],
+  "checklist": [
+    {
+      "requirement_id": "req_firma",
+      "critical": true,
+      "status": "falta_evidencia",
+      "rationale": "No se encontro la ultima pagina donde deberia constar la firma del deudor.",
+      "citations": [],
+      "missing": ["Firma del deudor", "Pagina final del documento"]
+    }
+  ],
+  "decision": null,
+  "abstain": {
+    "reason": "Evidencia insuficiente en requisitos criticos: falta firma del deudor.",
+    "missing": ["Firma del deudor"]
+  },
+  "context_pack_id": "hash456",
+  "meta": {
+    "model_versions": {"llm": "gpt-4o"},
+    "retrieval_k": 5,
+    "rerank_used": true,
+    "created_at": "2026-02-24T12:05:00Z"
+  }
+}

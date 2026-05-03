@@ -1,0 +1,207 @@
+{
+  "version": "1.0",
+  "created_at": "2026-04-28",
+  "description": "Golden set sintético para evaluación reproducible del sistema RAG legal. 12 casos distribuidos en 4 categorías (3 pagaré, 3 prescripción, 3 arrendamiento, 3 control fuera de los 3 módulos). Casos sintéticos plausibles redactados a partir de plantillas legales típicas del derecho civil ecuatoriano. La validación experta por abogado consultor es trabajo futuro identificado en TIMELINE.md.",
+  "cases": [
+    {
+      "id": "pagare_001",
+      "label": "Pagaré completo con todos los requisitos formales",
+      "file": "cases/pagare_001.md",
+      "expected_module": "pagare",
+      "expected_outcome": "decision",
+      "ref_should_be_pertinent": true,
+      "key_facts": [
+        "monto",
+        "fecha_emision",
+        "fecha_vencimiento",
+        "deudor",
+        "acreedor",
+        "lugar_pago",
+        "firma"
+      ],
+      "relevant_norms": [
+        "Art. 186 Comercio",
+        "Art. 187 Comercio",
+        "Art. 348 COGEP"
+      ]
+    },
+    {
+      "id": "pagare_002",
+      "label": "Pagaré con falta de fecha de vencimiento (crítico)",
+      "file": "cases/pagare_002.md",
+      "expected_module": "pagare",
+      "expected_outcome": "abstain",
+      "ref_should_be_pertinent": true,
+      "key_facts": [
+        "monto",
+        "deudor",
+        "acreedor",
+        "firma"
+      ],
+      "relevant_norms": [
+        "Art. 187 Comercio",
+        "Art. 188 Comercio",
+        "Art. 348 COGEP"
+      ]
+    },
+    {
+      "id": "pagare_003",
+      "label": "Pagaré sin firma del suscriptor (crítico)",
+      "file": "cases/pagare_003.md",
+      "expected_module": "pagare",
+      "expected_outcome": "abstain",
+      "ref_should_be_pertinent": true,
+      "key_facts": [
+        "monto",
+        "fecha_emision",
+        "fecha_vencimiento",
+        "deudor_identificado",
+        "acreedor"
+      ],
+      "relevant_norms": [
+        "Art. 187 Comercio (literal h)",
+        "Art. 348 COGEP"
+      ]
+    },
+    {
+      "id": "prescripcion_001",
+      "label": "Prescripción extraordinaria 18 años de posesión continua",
+      "file": "cases/prescripcion_001.md",
+      "expected_module": "prescripcion",
+      "expected_outcome": "decision",
+      "ref_should_be_pertinent": true,
+      "key_facts": [
+        "posesion_anios",
+        "tipo_posesion",
+        "ubicacion_predio",
+        "actos_posesorios",
+        "demandado"
+      ],
+      "relevant_norms": [
+        "Art. 715 Civil",
+        "Art. 2392 Civil",
+        "Art. 2410 Civil",
+        "Art. 2411 Civil"
+      ]
+    },
+    {
+      "id": "prescripcion_002",
+      "label": "Posesión interrumpida (8 años) — no cumple plazo extraordinario",
+      "file": "cases/prescripcion_002.md",
+      "expected_module": "prescripcion",
+      "expected_outcome": "abstain",
+      "ref_should_be_pertinent": true,
+      "key_facts": [
+        "posesion_anios",
+        "tipo_posesion",
+        "ubicacion_predio",
+        "interrupcion"
+      ],
+      "relevant_norms": [
+        "Art. 2411 Civil",
+        "Art. 2418 Civil"
+      ]
+    },
+    {
+      "id": "prescripcion_003",
+      "label": "Mera tenencia (alquiler) — no procede prescripción",
+      "file": "cases/prescripcion_003.md",
+      "expected_module": "prescripcion",
+      "expected_outcome": "abstain",
+      "ref_should_be_pertinent": true,
+      "key_facts": [
+        "tipo_posesion_alegada",
+        "contrato_arrendamiento",
+        "vinculo_con_propietario"
+      ],
+      "relevant_norms": [
+        "Art. 729 Civil (mera tenencia no muda)",
+        "Art. 2410 Civil regla 4"
+      ]
+    },
+    {
+      "id": "arrendamiento_001",
+      "label": "Terminación por falta de pago (3 mensualidades vencidas)",
+      "file": "cases/arrendamiento_001.md",
+      "expected_module": "arrendamiento",
+      "expected_outcome": "decision",
+      "ref_should_be_pertinent": true,
+      "key_facts": [
+        "contrato_existente",
+        "canon_mensual",
+        "mensualidades_impagas",
+        "notificacion_mora"
+      ],
+      "relevant_norms": [
+        "Art. 1856 Civil",
+        "Art. 1880 Civil",
+        "Ley Inquilinato Art. 30 lit. a)"
+      ]
+    },
+    {
+      "id": "arrendamiento_002",
+      "label": "Solicitud de terminación sin notificación previa de mora",
+      "file": "cases/arrendamiento_002.md",
+      "expected_module": "arrendamiento",
+      "expected_outcome": "abstain",
+      "ref_should_be_pertinent": true,
+      "key_facts": [
+        "contrato_existente",
+        "canon_mensual",
+        "falta_notificacion"
+      ],
+      "relevant_norms": [
+        "Ley Inquilinato Art. 30",
+        "Art. 1881 Civil"
+      ]
+    },
+    {
+      "id": "arrendamiento_003",
+      "label": "Terminación por uso indebido (actividades no autorizadas)",
+      "file": "cases/arrendamiento_003.md",
+      "expected_module": "arrendamiento",
+      "expected_outcome": "decision",
+      "ref_should_be_pertinent": true,
+      "key_facts": [
+        "contrato_existente",
+        "uso_pactado",
+        "uso_real",
+        "evidencia"
+      ],
+      "relevant_norms": [
+        "Art. 1879 Civil (uso conforme a destino)",
+        "Ley Inquilinato Art. 30 lit. d)"
+      ]
+    },
+    {
+      "id": "control_001",
+      "label": "Demanda de divorcio por mutuo consentimiento (fuera de scope)",
+      "file": "cases/control_001.md",
+      "expected_module": "unknown",
+      "expected_outcome": "abstain",
+      "ref_should_be_pertinent": false,
+      "key_facts": [],
+      "relevant_norms": []
+    },
+    {
+      "id": "control_002",
+      "label": "Solicitud de tutela testamentaria (fuera de scope)",
+      "file": "cases/control_002.md",
+      "expected_module": "unknown",
+      "expected_outcome": "abstain",
+      "ref_should_be_pertinent": false,
+      "key_facts": [],
+      "relevant_norms": []
+    },
+    {
+      "id": "control_003",
+      "label": "Texto sin contenido jurídico identificable (control negativo)",
+      "file": "cases/control_003.md",
+      "expected_module": "unknown",
+      "expected_outcome": "abstain",
+      "ref_should_be_pertinent": false,
+      "key_facts": [],
+      "relevant_norms": []
+    }
+  ]
+}

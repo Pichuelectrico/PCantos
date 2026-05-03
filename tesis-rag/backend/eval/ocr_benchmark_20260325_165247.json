@@ -1,0 +1,53 @@
+[
+  {
+    "filename": "pagare_muestra.pdf",
+    "engines": [
+      {
+        "ocr_engine": "Sin OCR (solo texto nativo)",
+        "convert_time_s": 12.0,
+        "chunk_time_s": 0.0,
+        "total_chars": 947,
+        "total_chunks": 11,
+        "avg_chunk_len": 81.0,
+        "whitespace_ratio": 0.181,
+        "short_line_ratio": 0,
+        "heading_count": 0,
+        "markdown_preview": "Por el monto de: $ 15,000.00 USD\n\nLugar y Fecha de Emisión: Quito, 28 de Febrero de 2026\n\nVencimiento: 31 de Diciembre de 2026\n\nYo,  JUAN  CARLOS  PEREZ  MENDOZA,  portador  de  la  cédula  de  ciudadanía  No.  1700000000, domiciliado  en  la  ciudad  de  Quito,  por  medio  del  presente  PAGARÉ  A  LA  ORDEN  me  obligo\n\nincondicionalmente, pura y simplemente, a pagar a la orden de BANCO DEL PICHINCHA C.A. o de quien  represente  sus  derechos,  la  cantidad  de  QUINCE  MIL  DÓLARES  DE  LOS "
+      }
+    ]
+  },
+  {
+    "filename": "pdf (1).pdf",
+    "engines": [
+      {
+        "ocr_engine": "Sin OCR (solo texto nativo)",
+        "convert_time_s": 12.6,
+        "chunk_time_s": 0.0,
+        "total_chars": 751,
+        "total_chunks": 1,
+        "avg_chunk_len": 9.0,
+        "whitespace_ratio": 0.123,
+        "short_line_ratio": 0,
+        "heading_count": 0,
+        "markdown_preview": "&lt;unknown&gt;\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-"
+      }
+    ]
+  },
+  {
+    "filename": "pdf.pdf",
+    "engines": [
+      {
+        "ocr_engine": "Sin OCR (solo texto nativo)",
+        "convert_time_s": 12.8,
+        "chunk_time_s": 0.0,
+        "total_chars": 4543,
+        "total_chunks": 1,
+        "avg_chunk_len": 9.0,
+        "whitespace_ratio": 0.125,
+        "short_line_ratio": 0,
+        "heading_count": 0,
+        "markdown_preview": "&lt;unknown&gt;\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-"
+      }
+    ]
+  }
+]

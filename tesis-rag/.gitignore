@@ -1,0 +1,40 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Milvus local (si se usa Lite por accidente)
+milvus_demo.db
+
+# Datos persistentes de Docker (Milvus + MinIO + etcd)
+volumes/
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.turbo/
+frontend/build/
+
+# Outputs y artefactos del runtime
+backend/outputs/*.json
+backend/outputs/*.txt
+!backend/outputs/.gitkeep
+
+# Editor / SO
+.DS_Store
+*.swp
+*~
+.idea/
+.vscode/
+
+# Datos raw del scraper SATJE (regenerables, no commitear)
+data/satje/

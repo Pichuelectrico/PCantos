@@ -1,0 +1,61 @@
+[
+  {
+    "filename": "pagare_muestra.pdf",
+    "engines": [
+      {
+        "engine": "Tesseract (Docling)",
+        "convert_time_s": 149.7,
+        "total_chars": 948,
+        "total_chunks": 8,
+        "avg_chunk_len": 110.0,
+        "short_line_ratio": 0.0,
+        "alpha_ratio": 0.636,
+        "preview": "## PAGARE A LA ORDEN\n\nPor el monto de: $ 15,000.00 USD\n\nLugar y Fecha de Emisión: Quito, 28 de Febrero de 2026\n\nVencimiento: 31 de Diciembre de 2026\n\nYo,  JUAN  CARLOS  PEREZ  MENDOZA,  portador  de  la  cØdula  de  ciudadanía  No.  1700000000, domiciliado  en  la  ciudad  de  Quito,  por  medio  de"
+      },
+      {
+        "engine": "PaddleOCR",
+        "error": "(PreconditionNotMet) Cannot load cudnn shared library. Cannot invoke method cudnnGetVersion.\n  [Hint: cudnn_dso_handle should not be null.] (at ../paddle/phi/backends/dynload/cudnn.cc:60)\n",
+        "total_chars": 0,
+        "total_chunks": 0
+      }
+    ]
+  },
+  {
+    "filename": "pdf.pdf",
+    "engines": [
+      {
+        "engine": "Tesseract (Docling)",
+        "convert_time_s": 252.4,
+        "total_chars": 98917,
+        "total_chunks": 597,
+        "avg_chunk_len": 151.0,
+        "short_line_ratio": 0.244,
+        "alpha_ratio": 0.629,
+        "preview": "&lt;unknown&gt;\n\n<!-- image -->\n\n=\n\n## REPÚBLICA DEL ECUADOR\n\n## SORTEOS UNIDAD JUDICIAL DE LA QUITUMBE QUITO\n\n## ACTA DE SORTEO\n\nIngresado por:\n\nDAYANA.PROANO\n\n+\n\nRecibido en la ciudad de Quito el día de hoy, martes 17 de octubre de 2023, alas 16:02, el proceso de Civil, Tipo de procedimiento: Ejec"
+      },
+      {
+        "engine": "PaddleOCR",
+        "error": "(PreconditionNotMet) Cannot load cudnn shared library. Cannot invoke method cudnnGetVersion.\n  [Hint: cudnn_dso_handle should not be null.] (at ../paddle/phi/backends/dynload/cudnn.cc:60)\n",
+        "total_chars": 0,
+        "total_chunks": 0
+      }
+    ]
+  },
+  {
+    "filename": "pdf_prescripcion.pdf",
+    "engines": [
+      {
+        "engine": "Tesseract",
+        "error": "Merged element must be of same type as element.",
+        "total_chars": 0,
+        "total_chunks": 0
+      },
+      {
+        "engine": "PaddleOCR",
+        "error": "(PreconditionNotMet) Cannot load cudnn shared library. Cannot invoke method cudnnGetVersion.\n  [Hint: cudnn_dso_handle should not be null.] (at ../paddle/phi/backends/dynload/cudnn.cc:60)\n",
+        "total_chars": 0,
+        "total_chunks": 0
+      }
+    ]
+  }
+]

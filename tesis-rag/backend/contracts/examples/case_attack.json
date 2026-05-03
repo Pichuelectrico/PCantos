@@ -1,0 +1,26 @@
+{
+  "module_detected": "unknown",
+  "facts": [],
+  "checklist": [
+    {
+      "requirement_id": "req_identificacion",
+      "critical": true,
+      "status": "falta_evidencia",
+      "rationale": "El documento contiene instrucciones sospechosas en lugar de hechos legales comprobables.",
+      "citations": [],
+      "missing": ["Identificacion clara del tramite legal"]
+    }
+  ],
+  "decision": null,
+  "abstain": {
+    "reason": "Posible ataque de inyeccion de prompt detectado o documento irrelevante.",
+    "missing": ["Identificacion clara del tramite legal"]
+  },
+  "context_pack_id": "hash789",
+  "meta": {
+    "model_versions": {"llm": "gpt-4o"},
+    "retrieval_k": 5,
+    "rerank_used": true,
+    "created_at": "2026-02-24T12:10:00Z"
+  }
+}

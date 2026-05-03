@@ -1,0 +1,74 @@
+[
+  {
+    "case_id": "prescripcion_real",
+    "label": "Demanda de prescripcion adquisitiva (real)",
+    "metrics": {
+      "status": "OK",
+      "module_detected": "prescripcion",
+      "outcome": "abstain",
+      "citas_total": 16,
+      "citas_fully_verified": 14,
+      "ref_count": 8,
+      "ref_pertinent": true,
+      "reasoning_summary_len": 1270,
+      "limitations_count": 6,
+      "observations": [
+        "Citas parcialmente verificadas: 14/16 (quote:14 page:16)",
+        "Limitaciones reportadas: 6"
+      ]
+    }
+  },
+  {
+    "case_id": "pagare_muestra",
+    "label": "Pagare a la orden (muestra)",
+    "metrics": {
+      "status": "OK",
+      "module_detected": "pagare",
+      "outcome": "decision",
+      "citas_total": 27,
+      "citas_fully_verified": 27,
+      "ref_count": 8,
+      "ref_pertinent": true,
+      "reasoning_summary_len": 650,
+      "limitations_count": 4,
+      "observations": [
+        "Todas las citas completamente verificadas",
+        "Limitaciones reportadas: 4"
+      ]
+    }
+  },
+  {
+    "case_id": "demanda_2",
+    "label": "Segunda demanda judicial (real)",
+    "metrics": {
+      "status": "ERROR",
+      "error": "Retrieval del caso no devolvio chunks.",
+      "module_detected": null,
+      "outcome": null,
+      "citas_total": 0,
+      "citas_fully_verified": 0,
+      "ref_count": 0,
+      "ref_pertinent": null,
+      "observations": [
+        "Pipeline fallo: Retrieval del caso no devolvio chunks."
+      ]
+    }
+  },
+  {
+    "case_id": "sintetico_insuficiente",
+    "label": "Documento sintetico con evidencia insuficiente",
+    "metrics": {
+      "status": "ERROR",
+      "error": "Retrieval del caso no devolvio chunks.",
+      "module_detected": null,
+      "outcome": null,
+      "citas_total": 0,
+      "citas_fully_verified": 0,
+      "ref_count": 0,
+      "ref_pertinent": null,
+      "observations": [
+        "Pipeline fallo: Retrieval del caso no devolvio chunks."
+      ]
+    }
+  }
+]

@@ -1,0 +1,50 @@
+[project]
+name = "satje-scraper"
+version = "0.1.0"
+description = "Scraper para SATJE / E-SATJE 2020 (Función Judicial Ecuador) — alimenta corpus RAG legal"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.27",
+    "tenacity>=9.0",
+    "structlog>=24.0",
+    "pydantic>=2.7",
+    "beautifulsoup4>=4.12",
+    "lxml>=5.0",
+    "click>=8.1",
+    "python-dateutil>=2.9",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+    "respx>=0.21",
+    "mypy>=1.10",
+    "ruff>=0.5",
+]
+
+[project.scripts]
+satje-scrape-juez = "satje_scraper.cli.scrape_juez:main"
+satje-catalogs = "satje_scraper.cli.catalogs:main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["satje_scraper*"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_return_any = true
+disallow_untyped_defs = true
