@@ -15,7 +15,7 @@ __pycache__/
 milvus_demo.db
 
 # Datos persistentes de Docker (Milvus + MinIO + etcd)
-volumes/
+# volumes/
 
 # Frontend
 frontend/node_modules/
